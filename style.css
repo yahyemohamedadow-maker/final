@@ -1,0 +1,60 @@
+ .div1{
+           
+            border: 5px solid rgb(158, 147, 147);
+            flex-direction: row;
+           
+            flex-wrap: wrap;
+            
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+            background-color: rgb(39, 160, 205);
+            flex-wrap: wrap;
+            
+
+            
+        }
+
+       
+        
+        .logo img{
+            display: flex; gap:15px;
+            align-items: center; width: 130px; 
+            clear: both;
+        }
+       h2{
+            font-size:30px; 
+            color: rgb(231, 231, 244);
+            text-decoration:none;
+            padding-left: 30px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            padding-top: 20px; padding-bottom: 20px;
+        }
+        .menu ul {
+            display: flex; list-style: none; flex-wrap: wrap;
+        }
+        .menu ul li a{
+            text-decoration: none; font-weight: bold; font-size: 20px; border-radius: 10px; padding: 10px 15px; color:rgb(2, 24, 44);
+        }
+        .menu ul li a:hover{
+            background-color: rgb(87, 48, 213);
+            color: rgb(192, 223, 236);
+        }
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            flex-wrap: wrap;
+        }
+ footer{
+            border: 2px solid grey;
+            background-color: rgb(15, 33, 67);
+            font-size:larger;
+            font-weight: bold;
+            text-align: center;
+            color: aliceblue;
+
+ }

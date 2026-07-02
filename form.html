@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+       
+    footer{
+        margin-top: 30px;
+    }
+    .form{
+        border: 10px solid gainsboro;
+        width: fit-content;
+        margin-top: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+        
+    }
+    fieldset{
+        border: 5px solid rgb(43, 128, 170);
+        border-radius: 3px;
+        
+    }
+    label{
+        font-size: medium;
+        font-weight: bold;
+        color: darkblue;
+        display: inline-flex;
+        margin-bottom: 10px;
+
+    }
+    ::placeholder{
+        font-style: italic;
+        color: rgb(7, 20, 16);
+        font-weight: 200px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+        background-color: #0c1279;
+    
+    }
+    input[type="submit"],
+    input[type="reset"] {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 25px;
+        background-color: #0b6c00;
+        color: white;
+        margin-right: 10px;
+    }
+   
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+
+    <title>Form</title>
+</head>
+
+<body>
+    <div class="div1">
+    <header>
+        <nav>
+            <div class="logo">
+            <!-- logo section -->
+         
+            <img src="images/logo .jpeg " alt="logo Somtech company">
+            <h2>Soma Telecom company</h2>
+           
+            </div>
+            <div class="menu">
+            <!-- navigation menu -->
+             <ul>
+                <li><a href="index.html">Home</a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <li><a href="about.html">About </a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <li><a href="service.html">Service</a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <li><a href="gallery.html">Gallery</a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <li><a href="table.html">Employee</a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <li><a href="form.html">Contact</a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <li><a href="help.html">Help </a></li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                
+             </ul>
+            </div>
+            
+        </nav>
+        
+    </header>
+    </div>
+    <main>
+    <div class="form">
+    <form action="method">
+   
+    
+        <section>
+            <h1 style="text-align: center;">Send us message</h1>
+            <article>
+                <p style="text-align: center; font-weight: lighter; font-size: 20pt;">We'd love to hear from you.</p>
+            </article>
+            <article>
+                <fieldset>
+                    <legend>Contact-form som tech company    </legend>
+                    <p><h4 style="text-align: center; font-size: 2  5 px; background-color: #327dd4;">Contact Form</h4></p>
+                    <p>
+                    <label for="Full Name:">Full Name:</label><br>
+                    <input type="text" name="Full Name" id="Full Name" placeholder="Enter your Full Name" required>
+                    </p>
+                    <p>
+                        <label for="Email Address">Email Address:</label><br>
+                        <input type="email" name="Email Address" id="Email Address" placeholder="Enter your Email Address" required>
+                    </p>
+                    <p>
+                        <label for="Phone Number">Phone Number:</label><br>
+                        <input type="tel" name="Phone Numeber:" id="Phone Number:" placeholder="Enter your Phone Number" required>
+                    </p>
+                    <p>
+                        <label for="Company Name">Company Name(Optional):</label><br>
+                        <input type="text" name="Company Name" id="Company Name" placeholder="Enter Company name">
+                    </p>
+                    <p>
+                        <label for="Subject">Subject:</label><br>
+                        <input type="text" name="Subject:" id="Subject" placeholder="Enter a Subject" required>
+                    </p>
+                    <p>
+                        <label for="Gender">Gender:</label> <br>
+                        <input type="radio" name="Gender" id="Male:" value="Male">
+                        <label for="Male">Male:</label>
+                        <input type="radio" name="Gender" id="Female:" value="Female">
+                        <label for="Female">Female:</label>
+                    </p>
+                    <p>
+                        <label for="Message">Message:</label><br>
+                        <textarea name="Comments" id="Comments" rows="6" cols="75" placeholder="Write your Message here...."></textarea>
+                    </p>
+                    <p>
+                        <input type="checkbox" name="checkbox" id="checkbox">
+                        <label for="i agree to the term & Conditions">i agree to the Term & Conditions</label>
+                    </p>
+                    <p>
+                        <input type="submit" name="submit" id="submit" value="Submit">&nbsp;&nbsp;&nbsp;&nbsp;
+                        <input type="reset" name="Reset" id="Reset" value="Reset">
+
+                    </p>
+                </fieldset>
+            </article>
+            
+        </section>
+
+
+    </form>
+  </div>
+  
+      
+    </main>
+    <div>
+        <footer>
+    <h4>All rights reserved &copy; 2026 Som Tech Company</h4>
+</footer>
+    </div>
+</body>
+</html>
